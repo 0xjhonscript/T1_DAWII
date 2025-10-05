@@ -1,0 +1,26 @@
+-- CREATE DATABASE
+DROP DATABASE IF EXISTS db_springboot_cloud;
+CREATE DATABASE db_springboot_cloud;
+
+-- USE DATABASE
+USE db_springboot_cloud;
+
+-- CREATE TABLE users
+CREATE TABLE users (
+    id BIGINT AUTO_INCREMENT NOT NULL,
+    dni VARCHAR(20) NOT NULL,
+    nombres VARCHAR(100) NOT NULL,
+    apellidos VARCHAR(100) NOT NULL,
+    nacimiento DATE NOT NULL,
+    CONSTRAINT users_pk PRIMARY KEY (id)
+)
+ENGINE=InnoDB
+DEFAULT CHARSET=utf8mb4
+COLLATE=utf8mb4_0900_ai_ci;
+
+-- Insertar datos en la tabla users
+INSERT INTO users (dni, nombres, apellidos, nacimiento) VALUES
+('12345678', 'Juan', 'Pérez Gómez', '1990-05-12'),
+('87654321', 'María', 'López Ramírez', '1985-09-23'),
+('45678912', 'Carlos', 'Fernández Torres', '2000-01-15'),
+('78912345', 'Ana', 'Martínez Soto', '1995-12-02')
